@@ -8,6 +8,14 @@ Start with the moment of use. Who opened this page, from where, what do they nee
 - **Change the composition** when desktop panes depend on simultaneous space. A filtered task queue can lead to a full-width detail view. Back restores filters, position and focus. A direct link opens the named object. Resizing preserves selection and unfinished edits. Choose the transition where real content stops fitting.
 - **Design a dedicated task view** when the entry point, sequence or evidence differs materially. An approval notification can open the exact asset revision with a route to the wider task. Use the same object, permissions, workflow rules and saved state across presentations. A separate URL makes sense when the task is worth linking to independently.
 
+## Navigation around the task
+
+Check the current integration branch for a shared compact header before adding navigation to a page. Extend its existing destinations and slots so the product presents one header. Start with the whole phone screenshot. Identify what tells the person where they are, what returns them to their work, and which destinations they switch between frequently. A focused review can use a compact context header, a direct return to its queue and a labeled menu for the broader workspace. A few peer destinations used throughout the day can justify a persistent bottom bar. Preserve access to global tools and use the host product’s shared navigation patterns.
+
+Check the top bar, side rail, page navigation and floating tools together at entry and mid-scroll. Open navigation by touch, identify the current destination, visit another destination and return to the same filtered item. Check the narrowest supported width and the point where the desktop shell first crowds the content. Inspect the outer edges for clipped account controls and watch whether overlays cover the final row or Save. A passing inner form can coexist with a failing shell. Identify the owning component and report the limitation when a shared fix is outside the brief.
+
+Apple calls out the space a sidebar consumes. Android adapts primary navigation to the available window. Use both as precedents when choosing an Axiom composition. [Apple sidebars](https://developer.apple.com/design/human-interface-guidelines/sidebars) and [Android adaptive navigation](https://developer.android.com/develop/ui/compose/layouts/adaptive/build-adaptive-navigation)
+
 ## CMP example: an asset needs a decision
 
 Lead with the asset title, revision and reason for review. Give the creative the available width and preserve its aspect ratio. Put the relevant comment or checklist beside the evidence in reading order. Keep required checks and blocking issues visible before approval. Let people open supporting history, inspect the asset at useful scale and return to the decision. Use the workflow's own labels for approval and requesting changes.

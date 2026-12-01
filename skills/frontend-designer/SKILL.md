@@ -6,7 +6,7 @@ description: >
   interfaces, changing layouts, or making a screen calmer or clearer. For critique-only
   requests, use an available design-review capability instead; do not edit the interface.
 metadata:
-  version: "1.5.0"
+  version: "1.5.1"
   phase: make
 ---
 
@@ -33,7 +33,7 @@ For an ambiguous observation such as "this table feels cluttered," inspect and e
 ## Load only the relevant guidance
 
 - **New screens or changes to hierarchy, layout, density, content, or type:** read [interaction and composition](references/interaction-and-composition.md).
-- For phone workflows, mobile-friendly CMP pages, or a workspace whose panes compete at narrow widths, use [designing for phones](references/designing-for-phones.md) when choosing the interaction model.
+- For phone workflows, mobile-friendly CMP pages, or a workspace whose panes compete at narrow widths, use [designing for phones](references/designing-for-phones.md) when choosing the interaction model. Inspect the whole viewport, including inherited navigation and floating tools. Report a shared-shell issue explicitly when its fix belongs outside the feature.
 - **Every visible change:** read [visual quality gates](references/visual-quality-gates.md), choosing full-screen or focused verification.
 - **Adding or changing controls, states, semantics, or responsive modes:** read [component and state conformance](references/component-state-conformance.md). Reuse verified unchanged contracts.
 - **Explicit visual corrections or disputed geometry:** read [acceptance and geometry](references/acceptance-and-geometry.md).
