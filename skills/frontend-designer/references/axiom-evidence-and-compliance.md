@@ -15,6 +15,13 @@ Use [`component-state-conformance.md`](component-state-conformance.md) to separa
 
 Reconcile conflicts according to the question being answered. Never claim that a public example compiles locally until the installed package confirms it, and never copy a Figma state that contradicts the verified component contract without an explicit product decision.
 
+## Match the rendered example
+
+For a disputed visual detail, open the exact example in the [official Axiom guides](https://optimizely-axiom.github.io/optiaxiom/guides/). Trace its composition in the [official source](https://github.com/optimizely-axiom/optiaxiom) and compare it with the installed package. Start with the documented children and slots before styling inside them. A component import and valid props can still produce a different visual result.
+
+- **Multiline choices.** In the [radio with description example](https://github.com/optimizely-axiom/optiaxiom/blob/main/apps/docs/demos/radio-group/description-usage/App.tsx), the option name is the radio label and helper copy uses its description slot. The control supplies its own alignment. Compare the visible circle to the first label line with the product font loaded, then add a description and wrap it at a narrow width. Inspect selected and unselected peers at normal viewing size. An enlarged nested text role or flex row can move the lettering while the outer boxes still align. Restore native composition before considering a manual offset.
+- **Dialog typography.** Start with the [Axiom Dialog form](https://optimizely-axiom.github.io/optiaxiom/components/dialog/). Use the header’s title, description and close affordance; let the footer size its actions. When a title looks heavy, inspect the loaded face and its weight registration. In a product theme that requests Nudge SemiBold at 600, a SemiBold file registered at 500 can send that request to ExtraBold. Compare family, physical face, size and tracking against the versioned product theme. A docs fallback may have different metrics. Flag a shared font mapping at its owner before any global change.
+
 ## Mandatory preflight
 
 Before writing UI code:

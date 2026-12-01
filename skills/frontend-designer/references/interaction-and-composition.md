@@ -46,6 +46,20 @@ Before components, name:
 
 One region must be visibly dominant through scale, placement, contrast or content—not merely declared primary in code.
 
+### Explore the arrangement before polishing it
+
+For an open-ended design or a surface that feels generic, sketch two materially different arrangements with the same content at the actual available width. Change what the eye can see together. A reviewer might scan peer values on a common edge, inspect a large specimen with nearby annotations, or move between versions in one stable viewing area. Pick the arrangement that reveals the important relationship most readily. A small targeted correction can use the existing composition.
+
+Look at the stronger sketch twice. At a glance, can you point to the subject and its closest counterpart? At reading distance, does each caption belong unmistakably to its subject? Give shared context one home. Let the strongest type belong to what the person came to inspect. Use Axiom type roles, spacing and controls to carry the chosen composition.
+
+When a designer prefers one example, capture their reason in terms another designer can see: “Both codes stay in view while I inspect a source.” Try that principle on a different task with fresh content before treating it as a reusable preference.
+
+### Compose the evidence inside the component
+
+Pick the item a person needs to inspect and use its real content to compose the control. For a print-code conflict, align the exact codes as peer choices and place each source directly under its code. Reserve full quotations for inspection. For a batch of CMYK conversions, keep the color names and four labeled numeric columns aligned. Give the values enough room for comparison and keep the printer-profile caveat near the approval action. A named swatch and its observed use can carry a color-role decision. Use the available evidence honestly, especially when a screen color only approximates a printed ink.
+
+Use the loaded product type roles to emphasize the value that changes the decision. Align first lines of multiline choices, give related lines a closer rhythm than adjacent options, and check the longest real source title. Read one answer from the rendered component: which source supports this code, or what is Deep Blue's K value? If the reviewer has to count positions or scan the same claim twice, revise the composition.
+
 ### Meaningful asymmetry
 
 Use unequal regions when the task has unequal importance. A large asset preview beside a narrower metadata panel is balanced because the image requires inspection scale. Equal columns are appropriate only when the evidence must be compared as peers.
@@ -131,6 +145,14 @@ Align text by the relationship: baseline for adjacent text, first-line alignment
 ### Hierarchy test
 
 Blur or squint at the rendered page. Page title, focal content, section hierarchy, body and metadata should remain distinguishable. If the hierarchy depends on many uppercase labels, pills or divider lines, redesign it with type and space.
+
+### Preserve status and severity during simplification
+
+Before removing a banner, tint or badge, identify the question it answers at a glance. A completed check, an unresolved blocker and an active filter convey different information. Use semantic intents alongside explicit text. Keep the selected filter recognizable regardless of severity. A zero count can be quiet. Place an informational banner near the work it summarizes when people need to recognize the latest result.
+
+### Align summary cards as a group
+
+Size the grid for its actual container, including a docked inspector. Give peer labels a common start and counts a consistent trailing edge. Reduce columns before labels wrap awkwardly or the last card becomes stranded. Check both sides of each layout change with the longest label and largest plausible count. Inspect interior alignments as well as card heights.
 
 ## 5. Density and content restraint
 

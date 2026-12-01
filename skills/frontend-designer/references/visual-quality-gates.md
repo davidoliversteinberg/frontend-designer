@@ -95,6 +95,12 @@ Any of these blocks completion regardless of score:
 - Quiet space has a purpose; dense information is localized.
 - Images are intentionally cropped and scaled for the judgment task.
 
+### Optical alignment
+
+Identify the relationship before adjusting layout. A radio belongs beside its primary label even when its description grows. A banner icon can introduce the first line of a long message or center on a short message block. A separate action row should have no influence on that relationship. In a dashboard, compare the positions of labels and values across adjacent cards as their available width changes.
+
+Inspect the official example and the installed component with its real font loaded. Compare visible glyphs, icons and controls at normal size in the browser, including a single line, a wrapped label, supporting text, and the intermediate width where wrapping begins. Enlarge text and check again. Equal bounding boxes can still look uneven. Check composition, alignment parent, native component slots, line height, font mapping and icon artwork before introducing a local offset. Verify the fix in its original context and exercise the same principle in a different component family.
+
 ### Typography gate
 
 - The approved product font has loaded and intended weights are available; distinguish declarations from actual rendered faces where tooling permits.

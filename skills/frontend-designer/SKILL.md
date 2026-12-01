@@ -6,7 +6,7 @@ description: >
   interfaces, changing layouts, or making a screen calmer or clearer. For critique-only
   requests, use an available design-review capability instead; do not edit the interface.
 metadata:
-  version: "1.4.0"
+  version: "1.5.0"
   phase: make
 ---
 
@@ -33,6 +33,7 @@ For an ambiguous observation such as "this table feels cluttered," inspect and e
 ## Load only the relevant guidance
 
 - **New screens or changes to hierarchy, layout, density, content, or type:** read [interaction and composition](references/interaction-and-composition.md).
+- For phone workflows, mobile-friendly CMP pages, or a workspace whose panes compete at narrow widths, use [designing for phones](references/designing-for-phones.md) when choosing the interaction model.
 - **Every visible change:** read [visual quality gates](references/visual-quality-gates.md), choosing full-screen or focused verification.
 - **Adding or changing controls, states, semantics, or responsive modes:** read [component and state conformance](references/component-state-conformance.md). Reuse verified unchanged contracts.
 - **Explicit visual corrections or disputed geometry:** read [acceptance and geometry](references/acceptance-and-geometry.md).
@@ -74,6 +75,7 @@ For a focused edit, state only the intended improvement, affected region/states,
 
 ## Design contract
 
+- Check optical alignment across the screen after fonts load. Identify what each icon, value or control belongs beside, then inspect the visible marks at the widths where text wraps. Apply the same check to a second component family. See the optical alignment gate in references/visual-quality-gates.md.
 - Establish hierarchy with scale, placement, type, alignment, and spacing before adding badges, borders, or color.
 - Choose spacing by relationships and density needs. More whitespace is not automatically better; retain readable content and adequate targets.
 - Use the approved product font and verify its rendered use. Do not invent font pairings or shrink essential copy to hide content excess.

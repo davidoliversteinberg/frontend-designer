@@ -1,0 +1,26 @@
+# Designing for phones
+
+Start with the moment of use. Who opened this page, from where, what do they need to see before acting, and what counts as finished? A notification may bring a reviewer directly to one revision. A marketer opening a campaign may need to scan several deadlines. Use customer evidence or the brief to choose the priority. Treat an inferred priority as a hypothesis.
+
+## Choose how the page changes
+
+- **Reflow** when the task and reading order already work in one column. A short brief can keep its headings, paragraphs and edit action. Let titles wrap at the user's text size.
+- **Change the composition** when desktop panes depend on simultaneous space. A filtered task queue can lead to a full-width detail view. Back restores filters, position and focus. A direct link opens the named object. Resizing preserves selection and unfinished edits. Choose the transition where real content stops fitting.
+- **Design a dedicated task view** when the entry point, sequence or evidence differs materially. An approval notification can open the exact asset revision with a route to the wider task. Use the same object, permissions, workflow rules and saved state across presentations. A separate URL makes sense when the task is worth linking to independently.
+
+## CMP example: an asset needs a decision
+
+Lead with the asset title, revision and reason for review. Give the creative the available width and preserve its aspect ratio. Put the relevant comment or checklist beside the evidence in reading order. Keep required checks and blocking issues visible before approval. Let people open supporting history, inspect the asset at useful scale and return to the decision. Use the workflow's own labels for approval and requesting changes.
+
+Use one leading edge for title, preview and feedback. Keep the version near the title and leave a larger gap before the next decision. Use Axiom body type for the reviewer's comment; allow it to wrap. Where two versions must be compared, keep versions explicitly labeled and preserve the same crop and zoom when switching. A persistent action area earns its space only if the preview, last comment and text input remain usable.
+
+## Verify the phone task
+
+Open the real entry point at a representative phone width. Identify the object and version, inspect the required evidence, act, and return. Exercise the longest realistic label, enlarged text, touch-only access and the on-screen keyboard when typing matters. Check Back and a transition between compact and wide layouts with an item selected. Record the route, state and screenshots. Distinguish browser emulation from checks on a physical phone.
+
+## Design precedents
+
+- Apple groups related content through alignment, space and disclosure. Apply that relationship with Axiom text roles and spacing tokens. [Apple layout guidance](https://developer.apple.com/design/human-interface-guidelines/layout)
+- Google's list-detail pattern keeps the selected object across one-pane and two-pane layouts. [Google adaptive layouts](https://developer.android.com/develop/adaptive-apps/guides/canonical-layouts)
+- Airbnb brings guest contact actions into the reservation a host is handling. Use the entry context to decide which action deserves proximity. [Airbnb reservations](https://www.airbnb.com/resources/hosting-homes/a/reservations-redesigned-765)
+- CMP documents asset preview, versioning and compliance review. Use the actual workflow to decide which evidence must survive a compact layout. [CMP content workspace](https://docs.optimizely.com/content-marketing-platform/docs/content-workspace) and [CMP compliance review](https://docs.optimizely.com/content-marketing-platform/docs/compliance-checker-overview)

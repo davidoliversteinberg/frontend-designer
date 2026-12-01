@@ -23,6 +23,10 @@ The skill:
 
 Read the [complete user guide](docs/frontend-designer-guide.md) for the workflow, evidence model, prompt recipes, installation details, and completion contract.
 
+## What's new in 1.5.0
+
+Phone workflows get a dedicated composition guide. Component guidance covers presenting evidence, preserving severity cues, aligning dashboard cards across container sizes, and checking multiline controls and dialog typography against official Axiom examples. The visual review now checks optical alignment across component families, including banners, controls and dashboard counts at wrapping widths. New regression briefs exercise these decisions with realistic content.
+
 ## What's new in 1.4.0
 
 1.4.0 catches up with `build-product-ui` on Axiom Play `main` as of 24 November 2026.
