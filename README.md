@@ -23,6 +23,10 @@ The skill:
 
 Read the [complete user guide](docs/frontend-designer-guide.md) for the workflow, evidence model, prompt recipes, installation details, and completion contract.
 
+## What's new in 1.5.2
+
+Alignment corrections now include matched screenshot crops at the reported width. A mobile menu regression covers short and wrapped labels alongside the title, avatar and close control.
+
 ## What's new in 1.5.1
 
 Phone reviews now exercise workspace navigation and local sections through the shared compact header, including a return to the same filtered item.

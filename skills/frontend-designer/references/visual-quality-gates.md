@@ -101,6 +101,10 @@ Identify the relationship before adjusting layout. A radio belongs beside its pr
 
 Inspect the official example and the installed component with its real font loaded. Compare visible glyphs, icons and controls at normal size in the browser, including a single line, a wrapped label, supporting text, and the intermediate width where wrapping begins. Enlarge text and check again. Equal bounding boxes can still look uneven. Check composition, alignment parent, native component slots, line height, font mapping and icon artwork before introducing a local offset. Verify the fix in its original context and exercise the same principle in a different component family.
 
+When a reviewer flags centering, reproduce the named row at their viewport and capture it at normal scale. Compare the painted icon with the letters it accompanies. A single label wrapping onto two lines can form one centered block. A title with a separate description has a distinct first-line anchor. In a toolbar, compare the title, avatar, button label and close glyph on the same row.
+
+Keep a matching crop before and after. A horizontal guide or the vertical bounds of the visible strokes can reveal a repeated offset. Use the result to inspect the native leading-icon slot, text metrics, SVG whitespace and line wrapping. Recheck the neighboring row, both sides of the wrapping width and the human-visible result. Derive the correction from that component's anatomy. A numeric offset measured in one font or icon set does not transfer to every component.
+
 ### Typography gate
 
 - The approved product font has loaded and intended weights are available; distinguish declarations from actual rendered faces where tooling permits.

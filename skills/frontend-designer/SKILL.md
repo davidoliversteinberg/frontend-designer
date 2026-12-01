@@ -6,7 +6,7 @@ description: >
   interfaces, changing layouts, or making a screen calmer or clearer. For critique-only
   requests, use an available design-review capability instead; do not edit the interface.
 metadata:
-  version: "1.5.1"
+  version: "1.5.2"
   phase: make
 ---
 
@@ -75,7 +75,7 @@ For a focused edit, state only the intended improvement, affected region/states,
 
 ## Design contract
 
-- Check optical alignment across the screen after fonts load. Identify what each icon, value or control belongs beside, then inspect the visible marks at the widths where text wraps. Apply the same check to a second component family. See the optical alignment gate in references/visual-quality-gates.md.
+- Check optical alignment across the screen after fonts load. Identify what each icon, value or control belongs beside, then inspect the visible marks at the widths where text wraps. For a reported alignment defect, retain a before-and-after crop from the same viewport showing the visible artwork and letters. Check a short label, its longest wrapped peer, and a second component family. See the optical alignment gate in references/visual-quality-gates.md.
 - Establish hierarchy with scale, placement, type, alignment, and spacing before adding badges, borders, or color.
 - Choose spacing by relationships and density needs. More whitespace is not automatically better; retain readable content and adequate targets.
 - Use the approved product font and verify its rendered use. Do not invent font pairings or shrink essential copy to hide content excess.
