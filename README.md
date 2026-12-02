@@ -23,6 +23,10 @@ The skill:
 
 Read the [complete user guide](docs/frontend-designer-guide.md) for the workflow, evidence model, prompt recipes, installation details, and completion contract.
 
+## What's new in 1.5.3
+
+Mobile navigation checks follow a complete round trip through dismissal, the parent list, reopening the original item, and available instance or product switches. The composition guide now covers action placement on wide and narrow review surfaces.
+
 ## What's new in 1.5.2
 
 Alignment corrections now include matched screenshot crops at the reported width. A mobile menu regression covers short and wrapped labels alongside the title, avatar and close control.

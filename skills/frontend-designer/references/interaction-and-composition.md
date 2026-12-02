@@ -223,6 +223,12 @@ Use for bounded decisions with a clear entry and exit. Content and actions must 
 
 Use a border only when the boundary conveys grouping, state or interaction. Use background changes to establish hierarchy between major regions, not to tint every section. Prefer low-contrast separators and neutral surfaces.
 
+### Action placement across widths
+
+Open the actual expanded state before positioning actions. Classify each as inspecting evidence, adding context, deferring, or committing. Keep evidence tools beside the thing they open. Give the decision a predictable trailing edge on wide surfaces, with the consequence of committing and an optional note close by. When there is room, align the evidence and decision controls across the bottom. Only introduce a side region when it brings related controls and context together at readable widths.
+
+At narrower widths, reflow in task order and preserve that grouping. Keep the primary action visible in focus order after any required inputs. Use a shared row for related actions where labels and touch targets fit. Check the longest primary label, disabled and enabled states, and the open note/editor. Capture the full wide and narrow surfaces. If the wide view still leaves unrelated actions bunched beneath one narrow content column, revise their placement before polishing spacing.
+
 ### Sticky action bars
 
 Use when actions must remain available through a long task. Reserve sufficient width, keep the action hierarchy stable and never allow clipping. Do not use a sticky bar merely to compensate for an overlong surface.

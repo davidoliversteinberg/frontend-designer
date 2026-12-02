@@ -6,7 +6,7 @@ description: >
   interfaces, changing layouts, or making a screen calmer or clearer. For critique-only
   requests, use an available design-review capability instead; do not edit the interface.
 metadata:
-  version: "1.5.2"
+  version: "1.5.3"
   phase: make
 ---
 
@@ -32,7 +32,7 @@ For an ambiguous observation such as "this table feels cluttered," inspect and e
 
 ## Load only the relevant guidance
 
-- **New screens or changes to hierarchy, layout, density, content, or type:** read [interaction and composition](references/interaction-and-composition.md).
+- **New screens or changes to hierarchy, layout, density, content, type, or action placement:** read [interaction and composition](references/interaction-and-composition.md).
 - For phone workflows, mobile-friendly CMP pages, or a workspace whose panes compete at narrow widths, use [designing for phones](references/designing-for-phones.md) when choosing the interaction model. Inspect the whole viewport, including inherited navigation and floating tools. Report a shared-shell issue explicitly when its fix belongs outside the feature.
 - **Every visible change:** read [visual quality gates](references/visual-quality-gates.md), choosing full-screen or focused verification.
 - **Adding or changing controls, states, semantics, or responsive modes:** read [component and state conformance](references/component-state-conformance.md). Reuse verified unchanged contracts.
@@ -81,6 +81,7 @@ For a focused edit, state only the intended improvement, affected region/states,
 - Use the approved product font and verify its rendered use. Do not invent font pairings or shrink essential copy to hide content excess.
 - Localize density; keep the main task recognizable even in a dense operational interface.
 - Reserve bright green for a meaningful primary action, not repeated row actions or selected filters.
+- Inspect expanded forms, drawers, and dialogs at their real content width. When action groups cluster beneath one side of a wide surface, compose evidence tools near the evidence and group notes, consequences, and the decision at the trailing edge. See [action placement](references/interaction-and-composition.md#action-placement-across-widths).
 - Give visual subjects enough scale to judge. Give configuration predictable labels, grouping, and save behavior.
 - Use real or realistic content early. Test long names, multiline text, and relevant non-happy states before calling the composition settled.
 - Make a subtractive pass after the first render: remove a badge, border, label, or control only when its removal preserves meaning and operability.
@@ -103,6 +104,7 @@ Spend checks where they find problems:
 - Check the initial desktop and narrow layout and the core interactions on the dev server before the first production build. A passing build is not a prerequisite for browser verification, and fixing what the browser shows before building saves a rebuild.
 - For an implemented approval, publication or history workflow, add focused state-transition tests: dependencies changing after approval, approval withdrawn during async work, and persistence failing partway through a multi-step update. Revalidate eligibility at commit time, and make sure a failure leaves no partial success or ineligible snapshot. This is local mock-data testing, not backend work.
 - Start the browser pass with the [interaction preflight](references/component-state-conformance.md#interaction-preflight), then reuse its verified selectors and readiness assertions in the full suite.
+- For changed mobile navigation, run the [navigation round trip](references/designing-for-phones.md#mobile-navigation-round-trip) in one browser session. A passing menu-open check leaves dismissal, return through the parent list, and available context switches unverified.
 - Run the final validation sequence once after the last relevant edit and reuse passing results while their inputs are unchanged. Browser-test-only edits do not need a new production build. Do not run dev and build processes against the same output directory, or hide failures with pipelines.
 
 For new screens or substantial redesigns, render the primary viewport and a narrower one, exercise changed states, and test both sides of affected responsive mode boundaries. Score the rendered screen using the quality gate: **17/20, no zero, all three core craft categories at 2, and no automatic failure**. Each core score needs observable evidence, not flattering adjectives.

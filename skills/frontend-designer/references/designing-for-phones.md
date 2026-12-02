@@ -28,6 +28,17 @@ Use one leading edge for title, preview and feedback. Keep the version near the 
 
 Open the real entry point at a representative phone width. Identify the object and version, inspect the required evidence, act, and return. Exercise the longest realistic label, enlarged text, touch-only access and the on-screen keyboard when typing matters. Check Back and a transition between compact and wide layouts with an item selected. Record the route, state and screenshots. Distinguish browser emulation from checks on a physical phone.
 
+### Mobile navigation round trip
+
+When a task changes mobile navigation or depends on a compact shell, use touch at the reported width (or a representative phone width) and follow the actual entry point through these steps in the same browser session:
+
+1. Open the local sections and the workspace menu, each separately. Close each using its visible close control. Check that the same route, active item, and in-progress state are still available. Verify focus returns to a usable trigger and reopen it without refreshing.
+2. Use the in-product Back or parent-list destination. Check that the landing page still uses its compact navigation and that its controls fit and respond to touch. Reopen the item from the list and exercise the original action again. Test browser Back separately when it is part of the flow.
+3. If instance, workspace, or product switching exists, open the picker and select a different available option. Assert the visible context and expected destination or data change. Test reload only when persistence is intended. Verify separate pickers independently when they serve different purposes.
+4. Recheck the most constrained relevant width and both sides of the affected layout breakpoint. Save a screenshot after a return step as well as the open menu. Report the routes, observed state, and browser or device.
+
+In Brand Health, start at Stride Health. Open and close the sections picker and workspace menu. Tap **Brands**, verify the compact Brands list, reopen Stride, and switch to **Stride Sandbox** in the workspace menu. Verify the selected demo instance after reload. Exercise **Product** separately and confirm the destination. Use the same principle in other products with their own parent routes and context switches.
+
 ## Design precedents
 
 - Apple groups related content through alignment, space and disclosure. Apply that relationship with Axiom text roles and spacing tokens. [Apple layout guidance](https://developer.apple.com/design/human-interface-guidelines/layout)
